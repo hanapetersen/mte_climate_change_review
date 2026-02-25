@@ -56,7 +56,7 @@ palette_check(palette_mte, plot = TRUE)
 palette_check(palette_trends, plot = TRUE)
 
 # set working directory
- wd <- "" # paste your working directory here
+wd <- "" # paste your working directory here
 # setwd(dir = wd)
 ```
 
